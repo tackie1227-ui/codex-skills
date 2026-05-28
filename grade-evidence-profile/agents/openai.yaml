@@ -1,0 +1,7 @@
+interface:
+  display_name: "GRADE Evidence Profile"
+  short_description: "Build GRADE intervention evidence tables."
+  default_prompt: "Use $grade-evidence-profile to develop a GRADE evidence profile from this intervention literature list."
+
+policy:
+  allow_implicit_invocation: true
